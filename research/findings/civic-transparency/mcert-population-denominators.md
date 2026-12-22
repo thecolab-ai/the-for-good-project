@@ -16,9 +16,9 @@ status: "draft"
 
 - The [CSV](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-table-for-council-profile-2026-release.csv) and [workbook](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Council-profile-2026-release.xlsx) give different 2025 populations for five of 78 councils. This affects the question of comparability in [stream 3](https://github.com/thecolab-ai/the-for-good-project/issues/3).
 - An illustrative NZ$1 million divided by the two Queenstown Lakes figures gives NZ$6.21 or NZ$18.59 per person. This example uses a hypothetical amount.
-- Hold the affected denominators for verification. The 2025 rates revenue control matched across all councils in [both formats of the same release](https://www.mcert.govt.nz/our-work/local-government/council-performance/).
+- For the June 2025 vintage, Stats NZ supports the five workbook populations. Check density separately. For these same five councils, the workbook’s reported densities do not agree with its own population and land area figures. The 2025 rates revenue control matched across all councils in [both formats of the same release](https://www.mcert.govt.nz/our-work/local-government/council-performance/).
 
-**Overall confidence** is Medium. The cell differences are reproducible. There is only one publisher.
+**Overall confidence** is Medium. The cell differences are reproducible. Stats NZ corroborates the workbook population figures for this vintage. The cause remains unconfirmed.
 
 ## Evidence
 
@@ -47,12 +47,34 @@ Across 12 selected fields and 78 names the [CSV](https://www.mcert.govt.nz/asset
 
 The source pairs above refer to the [CSV](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-table-for-council-profile-2026-release.csv) and [workbook](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Council-profile-2026-release.xlsx). For a separate check within the two publications, Hutt City has 114,200 in the 2025 population field and 58,000 in the governance population field in both files (CSV D7 and AB7, workbook Demographics D9 and Governance D9). Verify definitions before treating these fields as equivalent. This did not add to the 15 conflicts.
 
+### Which population can be reproduced?
+
+We compared the [Stats NZ June 2025 provisional workbook](https://www.stats.govt.nz/assets/Uploads/Subnational-population-estimates/Subnational-population-estimates-At-30-June-2025/Download-data/subnational-population-estimates-at-30-june-2025-provisional.xlsx) with MCERT by council and geographic level on 22 December 2026. We used the estimates for 30 June 2024 and 2025 in that release, keeping later revisions separate. We matched 11 regional councils to table 1 columns C and D, and 67 territorial authorities including Auckland to table 2 columns D and E. We matched Hutt City to Lower Hutt. These geographies overlap. We did not sum the rows.
+
+All 156 population cells in Demographics C and D matched. The CSV matched 73 of 78 in each year. To repeat the five 2025 checks in the order shown above, see table 2, cells E61, E65, E90, E44 and E66. The comparison supports those workbook population cells for that vintage. MCERT would need to confirm its intended source and geography.
+
+### Why a whole file cannot be treated as correct
+
+For Queenstown Lakes, Demographics D11 divided by F11 gives about 6.2 people per km² (53,800 / 8,719). G11 shows about 351.8. The CSV gives 6.2 in G10 but 161,000 and 142 in D10 and F10. The [council profile, page 13](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Large-metro-group-2026.pdf#page=13) gives 53,800, 8,718.6 km² and 6.2. For each of the five councils, compare G with D divided by F in the workbook. The five density figures appear against different councils when matched by name. Column G was outside the 12 original checks.
+
+Five **other** councils also merit a check. [MCERT’s glossary, page 3](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Performance-metrics-glossary-2026.pdf#page=3) identifies Stats NZ as the source for land area and distinguishes land from total area. This lets us check the published figures against their upstream source. In both download formats, 2025 land area differed by more than 1 km² from [Stats NZ’s 2025 territorial authority layer](https://datafinder.stats.govt.nz/layer/120963-territorial-authority-2025/), using [LAND_AREA_SQ_KM by code](https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/Territorial_Authority_2025/FeatureServer/0/query?where=1%3D1&outFields=TA2025_V1_00,TA2025_V1_00_NAME,LAND_AREA_SQ_KM&returnGeometry=false&f=json). We excluded differences of 1 km² or less from this test. The PDF figures below are from the [small metro and large provincial profiles](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Small-Metro-Large-Provincial-2026-metrics-revised.pdf) and [small provincial and rural profiles](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Small-provincial-and-rural-group-2026.pdf).
+
+| Council | TA code | Demographics / CSV | MCERT PDF page | MCERT km² | Stats NZ km² |
+|---|---|---|---|---:|---:|
+| Invercargill | 075 | F21 / F19 | 9 | 376.4 | 393.8 |
+| Kāpiti Coast | 043 | F22 / F20 | 11 | 3,109.0 | 731.5 |
+| Kaikōura | 054 | F48 / F46 | 19 | 393.8 | 2,048.7 |
+| Kaipara | 003 | F49 / F47 | 21 | 2,048.7 | 3,109.0 |
+| Kawerau | 026 | F50 / F48 | 23 | 731.5 | 28.8 |
+
+For example, the [Kawerau profile](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Small-provincial-and-rural-group-2026.pdf#page=23) gives 7,680 residents and 10.5 people per km². Keeping the September profile’s population fixed, dividing 7,680 by Stats NZ’s 28.79737508 km² gives 266.7. The [earlier MCERT workbook](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-release-for-council-profiles-v.5.xlsx) also has about 29 km² in F50 for the prior period. Confirm the boundary date and land definition before replacing values. These external checks do not change the count of 15 cross-format conflicts.
+
 ## Surprising or load-bearing claims
 
-| Claim | First source | Independent evidence | Confidence |
+| Claim | First source | Upstream evidence | Confidence |
 |---|---|---|---|
-| Five 2025 denominators depend on the file used | [MCERT CSV](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-table-for-council-profile-2026-release.csv) against [MCERT workbook](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Council-profile-2026-release.xlsx) | Same publisher. No independent source for the intended denominator verified here. | Medium |
-| The five rows also differ for population in 2024 and area in 2025 | Same files, columns C and F on Demographics and in the CSV | Same limitation | Medium |
+| Five 2025 denominators depend on the file used | [MCERT CSV](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-table-for-council-profile-2026-release.csv) against [MCERT workbook](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Council-profile-2026-release.xlsx) | Stats NZ table 2 agrees with all five workbook figures. MCERT’s intended extract remains unconfirmed. | Medium |
+| The five rows also differ for population in 2024 and area in 2025 | Same files, columns C and F on Demographics and in the CSV | Stats NZ table 2 and 2025 land areas support the workbook values for these five councils within rounding. | Medium |
 
 ## What would change this conclusion
 
@@ -65,7 +87,7 @@ A corrected file or crosswalk could resolve the discrepancies. If the publisher 
 
 ## Sources
 
-Retrieved and rechecked 14 December 2026 NZDT. AI assisted with drafting and Python checks.
+Original comparison 14 December 2026 NZDT. Downloads rechecked and Stats NZ comparisons added 22 December 2026 NZDT. AI assisted with drafting and Python checks.
 
 1. [MCERT council performance release](https://www.mcert.govt.nz/our-work/local-government/council-performance/).
 2. [September CSV](https://www.mcert.govt.nz/assets/Uploads/Local-government-documents/Council-measurement/Data-table-for-council-profile-2026-release.csv).
