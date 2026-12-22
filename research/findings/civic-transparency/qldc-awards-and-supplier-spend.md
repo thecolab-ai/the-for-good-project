@@ -1,5 +1,5 @@
 ---
-title: "Queenstown Lakes reports supplier totals but leaves individual contract payments unresolved"
+title: "What Queenstown Lakes’ 2025/26 quarterly reports show about contract payments"
 domain: "civic-transparency"
 issue: "#3"
 confidence: "High"
@@ -10,7 +10,7 @@ date: "2026-12-16"
 status: "draft"
 ---
 
-# Queenstown Lakes publishes supplier totals without a breakdown by contract
+# What Queenstown Lakes’ 2025/26 quarterly reports show about contract payments
 
 ## Executive answer
 
@@ -28,6 +28,12 @@ status: "draft"
 1. Find the two entries for WTP New Zealand Limited in the [Q2 award report, pages 1–2](https://www.qldc.govt.nz/media/yxgahzea/gets-contracts-awarded-q2-2025-2026.pdf). One covers [water filtration, 21 October](https://www.gets.govt.nz/QLDC/ExternalTenderDetails.htm?id=32395369), the other [Frankton Beach wastewater conveyance, 6 November](https://www.gets.govt.nz/QLDC/ExternalTenderDetails.htm?id=32325317). Both Government Electronic Tenders Service (GETS) notices use the name WT Partnership. This test uses the names printed by QLDC in its own two tables.
 2. Look up WTP on [page 3 of the Q2 supplier report](https://www.qldc.govt.nz/media/injhsbmz/supplier-spend-report-fy25-26-q2.pdf#page=3). There is one row for NZ$183,549. The [council’s definition](https://www.qldc.govt.nz/your-council/council-documents/awarded-council-contracts) pools all contracts and purchase orders by supplier. The [preceding quarter](https://www.qldc.govt.nz/media/r35hcwur/supplier-spend-report-fy25-26-q1.pdf#page=3) already shows NZ$173,974 for that name, before either award.
 3. Check the [January capital programme report, page 2](https://www.qldc.govt.nz/media/f5pdzfu0/4b-attachment-b-2025-26-capex-projects-report-jan-26.pdf#page=2). The Frankton Beach to Shotover project shows about NZ$87,000 in year-to-date actuals against a budget of about NZ$215,000 to that point. This covers a different period and the wider project. It cannot tell us the surveyor’s fee. We do not know whether either new contract generated a payment in Q2.
+
+### What QLDC has disclosed elsewhere
+
+The scope here is the four pairs of 2025/26 quarterly reports. QLDC has published more detail in other records. Its [January–March 2024 contracts list](https://www.qldc.govt.nz/media/n4mpcblv/3b-attachment-b-new-contracts-1-jan-24-31-mar-24-greater-than-50k.pdf#page=1) and [September 2024 review, attachment B](https://www.qldc.govt.nz/media/nzaj4nol/4-september-year-to-date-sensitive-expenditure-review.pdf#page=7) link contract numbers, suppliers and contract values. An approved value does not identify what was paid in a particular quarter.
+
+For a different supplier, [QLDC’s 9 March 2026 response LG26-0035, page 2](https://www.qldc.govt.nz/media/jhfndtnw/team-projects-redacted-sent-9-march-2026.pdf#page=2) identifies a monthly fee of NZ$750 excluding GST paid to Team Projects Advisory for work relating to Veolia contract CT15-002. The requester asked for the approximate share of the quarterly payment for each project. QLDC described the other engagements but did not break down the remaining spend by project. That partial answer supplies no payment data for WTP. To check WTP we would need the actual Q2 amounts for C-26-023, C-26-030, all other work and any credits, reconciled to NZ$183,549 excluding GST.
 
 ### Four reports of each kind, two different units of account
 
@@ -87,7 +93,7 @@ We checked the **RFx Outcome** section for a dollar sign. Seventy had none. The 
 
 ## Sources
 
-All live sources checked 16 December 2026. This volunteer check follows the [Stream 3 research suggestion](https://github.com/thecolab-ai/the-for-good-project/blob/main/streams/3-council-spending-is-public-but-not-legible-to-citi.md#what-we-could-do-about-it). QLDC and its GETS postings share an origin. Archives preserve versions and provide no independent corroboration.
+Original review 16 December 2026. The additional disclosures above were checked on 22 December 2026. This volunteer check follows the [Stream 3 research suggestion](https://github.com/thecolab-ai/the-for-good-project/blob/main/streams/3-council-spending-is-public-but-not-legible-to-citi.md#what-we-could-do-about-it). QLDC and its GETS postings share an origin. Archives preserve versions and provide no independent corroboration.
 
 1. [QLDC reporting definitions and quarterly index](https://www.qldc.govt.nz/your-council/council-documents/awarded-council-contracts).
 2. QLDC award PDFs for [Q1](https://www.qldc.govt.nz/media/hlae1hpi/gets-contracts-awarded-q1-2025-2026.pdf), [Q2](https://www.qldc.govt.nz/media/yxgahzea/gets-contracts-awarded-q2-2025-2026.pdf), [Q3](https://www.qldc.govt.nz/media/1uhpinyo/gets-contracts-awarded-q3-2025-2026.pdf) and [Q4](https://www.qldc.govt.nz/media/c2wdgajc/gets-contracts-awarded-q4-2025-2026.pdf).
